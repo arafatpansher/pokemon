@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+.page {
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffbe;
+  padding: 32px;
+}
+
+.pokemon-grid {
+  align-items: center;
+  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  gap: 24px;
+}
+
+.pokemon-card {
+  width: 300px;
+  background: #aee6ff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pokemon-card img {
+  width: 64px;
+  height: 64px;
+}
+
+.pokemon-card span {
+  font-size: 18px;
+  text-transform: lowercase;
+}
+
+span {
+  text-transform: lowercase;
+  color: black;
+}
